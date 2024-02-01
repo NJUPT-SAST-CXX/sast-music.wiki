@@ -69,7 +69,7 @@ getXXData(T1 param1, T2 param2, std::function<void(Result<ResponseEntity>)> call
 
 ### `SettingsUtils` (`Utils/SettingsUtils.h`)
 
-单例类，只能通过 `getInstance` 静态方法获得实例。管理需要本地存储的配置项。
+单例类，只能通过 `getInstance` 静态方法获取实例。管理需要本地存储的配置项
 
 > [!TIP]
 > 可以将播放列表序列化后通过本类存储。

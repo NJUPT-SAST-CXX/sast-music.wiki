@@ -20,7 +20,7 @@
 
 5. 数据处理
 
-  在 `ViewModel/SongLyricViewModel` 中定义新的成员函数用于处理歌词字符串，参数类型为 `QList<SongLyricEntity>`(`Service/NeteaseCloudMusic/Response/SongLyricEntity.h`，返回 `QList<SongLyric>` (`Model/SongLyric.h`) 类型的数据。函数功能为：将时间转换为以浩渺为单位的整数时间戳（`quint64`)，并与歌词（`Qstring`）对应起来，并存入列表，最后返回列表，歌词翻译不做。
+  在 `ViewModel/SongLyricViewModel` 中定义新的成员函数用于处理歌词字符串，参数类型为 `QList<SongLyricEntity>`(`Service/NeteaseCloudMusic/Response/SongLyricEntity.h`，返回 `QList<SongLyric>` (`Model/SongLyric.h`) 类型的数据。函数功能为：将时间转换为以毫秒为单位的整数时间戳（`quint64`)，并与歌词（`Qstring`）对应起来，并存入列表，最后返回列表，歌词翻译不做。
 
   作为参数的歌词原始字符串样例为：
 

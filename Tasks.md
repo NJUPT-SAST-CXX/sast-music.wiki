@@ -18,6 +18,9 @@
 
   在 `ViewModel/SongLyricViewModel` 中，仿照其他网络请求部分，将 `loadSongLyric(SongId songId)` 函数中网络请求的部分补全
 
+> [!IMPORTANT]
+> 不要频繁请求同一网络接口，不要在短期内重复登录同一账号，不要在短时间内多次重启应用，以防IP被ban
+
 5. 数据处理
 
   在 `ViewModel/SongLyricViewModel` 中定义新的成员函数用于处理歌词字符串，参数类型为 `QList<SongLyricEntity>`(`Service/NeteaseCloudMusic/Response/SongLyricEntity.h`，返回 `QList<SongLyric>` (`Model/SongLyric.h`) 类型的数据。函数功能为：将时间转换为以毫秒为单位的整数时间戳（`quint64`)，并与歌词（`Qstring`）对应起来，并存入列表，最后返回列表，歌词翻译不做。

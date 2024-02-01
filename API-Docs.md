@@ -9,6 +9,7 @@
 1. `bool isOk() const`
 
 返回状态是否为Ok
+
 2. `bool isErr() const`
 
 返回状态是否为Err
@@ -16,18 +17,23 @@
 3. `const T& unwrap() const&/T& unwrap() &/T& unwrap() &&`
 
 当状态为Ok，返回操作成功获得的值
+
 4. `const T& unwrapErr() const&/T& unwrapErr() &/T& unwrapErr() &&`
 
 当状态为Err，返回具体的错误
+
 5. `T unwrapOr(T&& def) const`
 
 若状态为Ok，则返回操作成果的值，否则返回所输入的参数def
+
 6. `T unwrapOrElse(F&& def) const`
 
 若状态为Ok，则返回操作成果的值，否则返回调用def的结果
+
 7. `auto map(F&& f) const -> Result<decltype(f(std::declval<T>()))>`
 
 返回另一个Result，如果原本状态为Err，则返回Result与原本一致；如果原本状态为Ok，则返回Result中存储为调用f的结果(将成功执行操作所得到的结果作为调用f函数唯一的参数)
+
 8. `auto andThen(F&& f) const -> decltype(f(std::declval<T>()))`
 
 若状态为Ok，则返回调用f的结果(将成功执行操作所得到的结果作为调用f函数唯一的参数)，否则返回具体的错误

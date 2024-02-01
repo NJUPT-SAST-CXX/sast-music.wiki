@@ -54,9 +54,10 @@ getXXData(T1 param1, T2 param2, std::function<void(Result<ResponseEntity>)> call
 
   给定歌曲ID，获取歌曲歌词，得到 `Result<SongLyricEntity>` 类型的结果，并调用 `callback`
 
-其他方法请自行阅读以下文档，如果现有方法没有覆盖到所需功能，请自行添加所需代码。包括网络类（`Service/NeteaseCloudMusic/CloudMusicClient`)，反序列化器(`Service/NeteaseCloudMusic/Deserializer`)，实体类（`Service/NeteaseCloudMusic/Response`)
-
-网易云音乐网页版公开API文档：[网易云音乐 NodeJS 版 API](https://binaryify.github.io/NeteaseCloudMusicApi/)
+> [!NOTE]
+> 其他方法请自行阅读以下文档，如果现有方法没有覆盖到所需功能，请自行添加所需代码。包括网络类（`Service/NeteaseCloudMusic/CloudMusicClient`)，反序列化器(`Service/NeteaseCloudMusic/Deserializer`)，实体类（`Service/NeteaseCloudMusic/Response`)
+> 
+> [网易云音乐 NodeJS 版 API](https://binaryify.github.io/NeteaseCloudMusicApi/)
 
 ## 配置文件
 
